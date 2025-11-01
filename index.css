@@ -1,0 +1,65 @@
+html, body
+{ 
+    margin: 0;
+    height: 100%;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 10pt;
+}
+
+header
+{
+    height: 50px;
+    line-height: 50px; /*Text Vertical Center align*/
+    background-color: rgb(222, 215, 250);
+    color: goldenrod;
+}
+
+footer
+{
+    height: 30px;
+    line-height: 50px; 
+    background: black;
+    color: whitesmoke;
+    font-size: 8pt;
+    text-align: center;
+}
+
+section
+{
+    height: calc(100% - 80px); /*100% - (header height + footer height)*/
+    overflow: hidden;
+}
+section .slides
+{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    transition: transform 0.2s ease-in-out;
+}
+section .slides .slide
+{
+    width: 100%;
+    height: 100%;
+    background-size: 100% 100%;
+    flex-shrink: 0;
+}
+section .slides .s1
+{
+    background-image: url('Images/b1.jpg');
+    
+}
+section .slides .s2
+{
+    background-image: url('Images/b2.jpg');
+    
+}
+section .slides .s3
+{
+    background-image: url('Images/b3.jpg');
+    
+}
+section .slides .s4
+{
+    background-image: url('Images/b4.jpg');
+    
+}
